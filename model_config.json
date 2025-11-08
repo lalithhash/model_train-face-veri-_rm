@@ -1,0 +1,13 @@
+{
+  "metric": "cosine",
+  "threshold": 0.3809913694858551,
+  "backbone": "facenet-pytorch InceptionResnetV1 (vggface2)",
+  "image_size": 160,
+  "train_accuracy": 0.9868181818181818,
+  "test_metrics": {
+    "accuracy": 0.976,
+    "precision": 0.968503937007874,
+    "recall": 0.984,
+    "f1": 0.976190476190476
+  }
+}
